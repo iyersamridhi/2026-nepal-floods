@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:54:24.074601Z",
+  "generatedAt": "2026-12-23T13:39:18.805276Z",
   "note": "Auto-scraped from 21 configured official sources (MoFA, MEA, Xinhua, curated seeds). Summaries are excerpts — read the cited source.",
   "sources": [
     "Nepal Ministry of Foreign Affairs",
@@ -29,8 +29,8 @@
   "items": [
     {
       "id": "mofa-9ffecc84cdfd",
-      "timestamp": "2026-12-23T05:53:51.320480Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
+      "timestamp": "2026-12-23T13:38:47.349531Z",
+      "publishedLabel": "23 Dec 2026 · 7:23 pm",
       "region": [
         "nepal",
         "foreign"
@@ -46,8 +46,8 @@
     },
     {
       "id": "mofa-81b830e2614e",
-      "timestamp": "2026-12-23T05:53:49.392210Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
+      "timestamp": "2026-12-23T13:38:45.338128Z",
+      "publishedLabel": "23 Dec 2026 · 7:23 pm",
       "region": [
         "nepal",
         "foreign"
@@ -63,8 +63,8 @@
     },
     {
       "id": "mofa-5f3f68cf50bb",
-      "timestamp": "2026-12-23T05:53:47.544801Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
+      "timestamp": "2026-12-23T13:38:42.942847Z",
+      "publishedLabel": "23 Dec 2026 · 7:23 pm",
       "region": [
         "nepal",
         "foreign"
@@ -80,8 +80,8 @@
     },
     {
       "id": "mofa-4a89f2ee088a",
-      "timestamp": "2026-12-23T05:53:45.352308Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
+      "timestamp": "2026-12-23T13:38:40.255372Z",
+      "publishedLabel": "23 Dec 2026 · 7:23 pm",
       "region": [
         "nepal",
         "foreign"
@@ -97,8 +97,8 @@
     },
     {
       "id": "mofa-d1a34338786b",
-      "timestamp": "2026-12-23T05:53:43.188806Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
+      "timestamp": "2026-12-23T13:38:37.932878Z",
+      "publishedLabel": "23 Dec 2026 · 7:23 pm",
       "region": [
         "nepal",
         "foreign"
@@ -114,8 +114,8 @@
     },
     {
       "id": "mofa-0faf3d9c1216",
-      "timestamp": "2026-12-23T05:53:40.748267Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
+      "timestamp": "2026-12-23T13:38:35.621504Z",
+      "publishedLabel": "23 Dec 2026 · 7:23 pm",
       "region": [
         "nepal",
         "foreign"
@@ -131,8 +131,8 @@
     },
     {
       "id": "mofa-4f5777d2210a",
-      "timestamp": "2026-12-23T05:53:38.621798Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
+      "timestamp": "2026-12-23T13:38:33.329120Z",
+      "publishedLabel": "23 Dec 2026 · 7:23 pm",
       "region": [
         "nepal",
         "foreign"
@@ -147,43 +147,9 @@
       "contentHash": "009a7b497a8a2a13"
     },
     {
-      "id": "mofa-84c1baa9b38d",
-      "timestamp": "2026-12-23T05:53:36.432086Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
-      "region": [
-        "nepal",
-        "foreign"
-      ],
-      "source": "Nepal Ministry of Foreign Affairs",
-      "sourceUrl": "https://mofa.gov.np/content/1879/daily-update-07-september-bhote-koshi-flood/",
-      "title": "Daily Situation Update on Bhote Koshi River Floods- 07 September 2026",
-      "summary": "Latest Figures as Reported by Our Agencies: 13,396 people have been rescued so far, including over 300 foreigners. Around 5,000 people still remain missing, including approximately 600 foreigners from 35 countries.",
-      "citation": "Nepal Ministry of Foreign Affairs — Daily Situation Update on Bhote Koshi River Floods- 07 September 2026",
-      "kind": "update",
-      "scrapeMethod": "rule-based",
-      "contentHash": "8bcaf9a19906c4f4"
-    },
-    {
-      "id": "mofa-852ff0a91973",
-      "timestamp": "2026-12-23T05:53:33.944945Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
-      "region": [
-        "nepal",
-        "foreign"
-      ],
-      "source": "Nepal Ministry of Foreign Affairs",
-      "sourceUrl": "https://mofa.gov.np/content/1881/daily-update-8-september-bhote-koshi-flood/",
-      "title": "Daily Situation Update on Bhote Koshi River Floods- 08 September 2026",
-      "summary": "Latest Figures as Reported by Our Agencies: 13,583 people have been rescued so far, including over 300 foreigners. Around 5,300 people still remain missing, including approximately 600 foreigners from 35 countries.",
-      "citation": "Nepal Ministry of Foreign Affairs — Daily Situation Update on Bhote Koshi River Floods- 08 September 2026",
-      "kind": "update",
-      "scrapeMethod": "rule-based",
-      "contentHash": "d500cf26e319c801"
-    },
-    {
       "id": "mofa-0b4944327baf",
-      "timestamp": "2026-12-23T05:53:31.225884Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
+      "timestamp": "2026-12-23T13:38:29.156249Z",
+      "publishedLabel": "23 Dec 2026 · 7:23 pm",
       "region": [
         "nepal",
         "foreign"
@@ -199,8 +165,8 @@
     },
     {
       "id": "mofa-5e47b388511e",
-      "timestamp": "2026-12-23T05:53:28.731551Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
+      "timestamp": "2026-12-23T13:38:26.891833Z",
+      "publishedLabel": "23 Dec 2026 · 7:23 pm",
       "region": [
         "nepal",
         "foreign"
@@ -216,8 +182,8 @@
     },
     {
       "id": "mofa-10e37c2acfc2",
-      "timestamp": "2026-12-23T05:53:26.220550Z",
-      "publishedLabel": "23 Dec 2026 · 11:38 am",
+      "timestamp": "2026-12-23T13:38:24.645389Z",
+      "publishedLabel": "23 Dec 2026 · 7:23 pm",
       "region": [
         "nepal",
         "foreign"
