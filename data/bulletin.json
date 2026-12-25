@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:48:38.388472Z",
+  "generatedAt": "2026-12-25T23:56:51.289235Z",
   "note": "Auto-scraped from 21 configured official sources (MoFA, MEA, Xinhua, curated seeds). Summaries are excerpts — read the cited source.",
   "sources": [
     "Nepal Ministry of Foreign Affairs",
@@ -28,26 +28,26 @@
   "skippedUnchanged": false,
   "items": [
     {
-      "id": "mofa-81b830e2614e",
-      "timestamp": "2026-12-25T19:47:42.869378Z",
-      "publishedLabel": "26 Dec 2026 · 1:32 am",
+      "id": "mofa-9ffecc84cdfd",
+      "timestamp": "2026-12-25T23:56:25.992514Z",
+      "publishedLabel": "26 Dec 2026 · 5:41 am",
       "region": [
         "nepal",
         "foreign"
       ],
       "source": "Nepal Ministry of Foreign Affairs",
-      "sourceUrl": "https://mofa.gov.np/content/1873/fifth-press-briefing-bhote-kosi-fluids/",
-      "title": "Fifth Press Briefing on Bhote Koshi Floods",
-      "summary": "Out of estimated 3 thousand people at the time of the disaster who were en route to and from Mount Kailash, about 2500 people (mostly pilgrimage) have already returned through Hilsa and Tatopani. Remaining people have also being facilitated and some are returning from Lhasa by air. As of the latest available information, 1114 bodies have been recovered, around 3,900 people still remain missing, and 11,993 people have been rescued so far, including over 300 foreign…",
-      "citation": "Nepal Ministry of Foreign Affairs — Fifth Press Briefing on Bhote Koshi Floods",
+      "sourceUrl": "https://mofa.gov.np/content/1869/fourth-press-briefing-on-bhote-koshi-flood/",
+      "title": "Fourth Press Briefing on Bhote Koshi Flood",
+      "summary": "As of the latest available information, 1010 bodies have been recovered, around 4 thousand people still remain unaccounted for, and more than 11,800 people have been rescued so far, including around 324 foreign nationals, including 5 who are in contact. Approximately 590 foreign nationals from 39 countries remain missing. These figures continue to be updated as search and verification operations progress. The Ministry's Emergency Control Room continues to coordinate…",
+      "citation": "Nepal Ministry of Foreign Affairs — Fourth Press Briefing on Bhote Koshi Flood",
       "kind": "update",
       "scrapeMethod": "rule-based",
-      "contentHash": "f83fb3fbffbabe82"
+      "contentHash": "4f549c677c8dceef"
     },
     {
       "id": "mofa-5f3f68cf50bb",
-      "timestamp": "2026-12-25T19:47:40.576905Z",
-      "publishedLabel": "26 Dec 2026 · 1:32 am",
+      "timestamp": "2026-12-25T23:56:21.627439Z",
+      "publishedLabel": "26 Dec 2026 · 5:41 am",
       "region": [
         "nepal",
         "foreign"
@@ -63,8 +63,8 @@
     },
     {
       "id": "mofa-4a89f2ee088a",
-      "timestamp": "2026-12-25T19:47:38.585880Z",
-      "publishedLabel": "26 Dec 2026 · 1:32 am",
+      "timestamp": "2026-12-25T23:56:19.405445Z",
+      "publishedLabel": "26 Dec 2026 · 5:41 am",
       "region": [
         "nepal",
         "foreign"
@@ -80,8 +80,8 @@
     },
     {
       "id": "mofa-d1a34338786b",
-      "timestamp": "2026-12-25T19:47:36.424143Z",
-      "publishedLabel": "26 Dec 2026 · 1:32 am",
+      "timestamp": "2026-12-25T23:56:17.143491Z",
+      "publishedLabel": "26 Dec 2026 · 5:41 am",
       "region": [
         "nepal",
         "foreign"
@@ -97,8 +97,8 @@
     },
     {
       "id": "mofa-0faf3d9c1216",
-      "timestamp": "2026-12-25T19:47:34.437512Z",
-      "publishedLabel": "26 Dec 2026 · 1:32 am",
+      "timestamp": "2026-12-25T23:56:15.248816Z",
+      "publishedLabel": "26 Dec 2026 · 5:41 am",
       "region": [
         "nepal",
         "foreign"
@@ -114,8 +114,8 @@
     },
     {
       "id": "mofa-4f5777d2210a",
-      "timestamp": "2026-12-25T19:47:32.485194Z",
-      "publishedLabel": "26 Dec 2026 · 1:32 am",
+      "timestamp": "2026-12-25T23:56:13.084448Z",
+      "publishedLabel": "26 Dec 2026 · 5:41 am",
       "region": [
         "nepal",
         "foreign"
@@ -131,8 +131,8 @@
     },
     {
       "id": "mofa-84c1baa9b38d",
-      "timestamp": "2026-12-25T19:47:30.348724Z",
-      "publishedLabel": "26 Dec 2026 · 1:32 am",
+      "timestamp": "2026-12-25T23:56:10.597580Z",
+      "publishedLabel": "26 Dec 2026 · 5:41 am",
       "region": [
         "nepal",
         "foreign"
@@ -148,8 +148,8 @@
     },
     {
       "id": "mofa-852ff0a91973",
-      "timestamp": "2026-12-25T19:47:28.242960Z",
-      "publishedLabel": "26 Dec 2026 · 1:32 am",
+      "timestamp": "2026-12-25T23:56:08.088807Z",
+      "publishedLabel": "26 Dec 2026 · 5:41 am",
       "region": [
         "nepal",
         "foreign"
@@ -162,6 +162,23 @@
       "kind": "update",
       "scrapeMethod": "rule-based",
       "contentHash": "d500cf26e319c801"
+    },
+    {
+      "id": "mofa-0b4944327baf",
+      "timestamp": "2026-12-25T23:56:05.821314Z",
+      "publishedLabel": "26 Dec 2026 · 5:41 am",
+      "region": [
+        "nepal",
+        "foreign"
+      ],
+      "source": "Nepal Ministry of Foreign Affairs",
+      "sourceUrl": "https://mofa.gov.np/content/1882/daily-update-september-09/",
+      "title": "Daily Situation Update on Bhote Koshi River Floods- 09 September 2026",
+      "summary": "Latest Figures as Reported by Our Agencies: Rescued: 13,646 people have been rescued so far, including over 300 foreigners. Three people have been rescued alive from the tunnels so far (2 Nepali nationals from Upper Trishuli 3A tunnel on 04 September 2026 and 1 Chinese national from Upper Trishuli 1 tunnel on 05 September 2026). Missing : Around 5,100 people still remain missing, including approximately 600 foreigners from 35 countries.",
+      "citation": "Nepal Ministry of Foreign Affairs — Daily Situation Update on Bhote Koshi River Floods- 09 September 2026",
+      "kind": "update",
+      "scrapeMethod": "rule-based",
+      "contentHash": "b27a939d3f550475"
     },
     {
       "id": "ndrrma-foreign-nationals-1sep",
@@ -197,6 +214,23 @@
       "kind": "update",
       "scrapeMethod": "rule-based",
       "contentHash": "2ae823583db7a6a3"
+    },
+    {
+      "id": "mofa-75c4307f4529",
+      "timestamp": "2026-08-31T15:18:00+05:45",
+      "publishedLabel": "31 Aug 2026 · 3:18 pm",
+      "region": [
+        "nepal",
+        "foreign"
+      ],
+      "source": "Nepal Ministry of Foreign Affairs",
+      "sourceUrl": "https://mofa.gov.np/content/1868/press-briefing-by-the-spokesperson-on-bhote/",
+      "title": "Press Briefing by the Spokesperson on Bhote Koshi Flood",
+      "summary": "In this hour of difficulty, the Government continues its close communication and coordination with our immediate neighbours and international community. Many foreign nationals are still missing. So, a dedicated Emergency Control Room at the Ministry is coordinating with relevant agencies as well as with the families of missing people. The situation is being effectively handled by unified teams of our security and other agencies. Our agencies are working with specialized…",
+      "citation": "Nepal Ministry of Foreign Affairs — Press Briefing by the Spokesperson on Bhote Koshi Flood",
+      "kind": "update",
+      "scrapeMethod": "rule-based",
+      "contentHash": "f88a55bf12b09a46"
     },
     {
       "id": "nepal-police-dna-profiling-31aug",
@@ -249,21 +283,21 @@
       "contentHash": "4625b2315d4c5914"
     },
     {
-      "id": "mofa-0f39aa2364bf",
-      "timestamp": "2026-08-29T15:00:00+05:45",
-      "publishedLabel": "29 Aug 2026 · 3:00 pm",
+      "id": "mofa-834bd7368b7e",
+      "timestamp": "2026-08-28T17:00:00+05:45",
+      "publishedLabel": "28 Aug 2026 · 5:00 pm",
       "region": [
         "nepal",
         "foreign"
       ],
       "source": "Nepal Ministry of Foreign Affairs",
-      "sourceUrl": "https://mofa.gov.np/content/1866/press-briefing-note-by-hon--minister-for/",
-      "title": "Press Briefing Note by Hon. Minister for Foreign Affairs on Bhote Koshi Flood",
-      "summary": "So far, 626 bodies have been recovered from the areas and about 2400 people are still unaccounted for. Over 4450 people have been rescued from the regions, including over 187 foreign nationals. As operations continue, updated and further verified figures will be available on the Ministry website. The Government of Nepal is in close communication and coordination with our immediate neighbours and international community. As many foreign nationals are also missing, a…",
-      "citation": "Nepal Ministry of Foreign Affairs — Press Briefing Note by Hon. Minister for Foreign Affairs on Bhote Koshi Flood",
+      "sourceUrl": "https://mofa.gov.np/content/1864/latest-updates-on-flash-floods--28-august/",
+      "title": "Latest Updates on Flash Floods- 28 August 2026",
+      "summary": "So far, 538 bodies have been recovered from the river areas, while many people, both locals and tourists, are still missing. According to the latest available information, out of 642 people from 33 countries, 122 have been found and 520 are still missing (list attached). These figures remain subject to verification as search and rescue operations continue. Emergency Response Team at the Ministry can be contacted at Emergency Hotline/WhatsApp : +977-9744441227,…",
+      "citation": "Nepal Ministry of Foreign Affairs — Latest Updates on Flash Floods- 28 August 2026",
       "kind": "update",
       "scrapeMethod": "rule-based",
-      "contentHash": "fe62f790f5fda232"
+      "contentHash": "49e5dd03f42cbb60"
     },
     {
       "id": "xinhua-gyirong-cd16e8678ae4",
