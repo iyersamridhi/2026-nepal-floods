@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:36:41.436231Z",
+  "generatedAt": "2026-12-27T13:07:13.786109Z",
   "note": "Auto-scraped from 21 configured official sources (MoFA, MEA, Xinhua, curated seeds). Summaries are excerpts — read the cited source.",
   "sources": [
     "Nepal Ministry of Foreign Affairs",
@@ -114,7 +114,7 @@
       "contentHash": "293bb4a08b8ed256"
     },
     {
-      "id": "mea-942e03a68d23",
+      "id": "mea-control-room-seed",
       "timestamp": "2026-08-27T12:00:00+05:30",
       "publishedLabel": "27 Aug 2026 · 12:00 pm",
       "region": [
@@ -124,11 +124,11 @@
       "source": "India Ministry of External Affairs",
       "sourceUrl": "https://www.mea.gov.in/press-releases?dtl/41702/Special_Control_Room_in_MEA_for_Nepal_Floods_Situation",
       "title": "Special Control Room in MEA for Nepal Floods Situation",
-      "summary": "This website belongs to the Ministry of External Affairs, Government of India. Website content is managed by the XPD Division, Ministry of External Affairs, Government of India.",
-      "citation": "India Ministry of External Affairs — Special Control Room in MEA for Nepal Floods Situation",
+      "summary": "The Ministry of External Affairs established a 24×7 Special Control Room in Delhi for the Nepal floods. Control room: +91 11 2308 8718, +91 11 2308 8719, +91 11 2301 2113. WhatsApp calls/messages: +91 9968291988. Email: situationroom@mea.gov.in. Embassy of India Kathmandu (WhatsApp): +977 985 131 6807, +977 970 910 7500, +977 981 032 6117. Embassy of India Beijing (WhatsApp): +86 18514284905. Nepali authorities listed include Tourist Police, Nepal Army, NDRRMA, and…",
+      "citation": "MEA press release — Special Control Room in MEA for Nepal Floods Situation",
       "kind": "update",
       "scrapeMethod": "rule-based",
-      "contentHash": "7c43e347501597ac"
+      "contentHash": "4e5bc0dc24197771"
     },
     {
       "id": "dot-foreign-nationals-bhotekoshi",
